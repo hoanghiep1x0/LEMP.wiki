@@ -62,12 +62,12 @@ touch /opt/lemp/templates/ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 ```
 
-When done with the configuration run the installer.Change the user_login  and passwod_login and  example.com according to your settings.
+When done with the configuration run the installer.Change the user_login  and user_site and  example.com according to your settings.
 
 To login with the right user login ssh using port 6000 not 22 after install.
 
 ```
-/opt/lemp/install.sh -u user_login -h example.com -p passwod_login;
+/opt/lemp/install.sh -u user_site -h example.com -p passwod_login;
 ```
 
 It generally took a 15-60 minute installation time with a 1GB vultr (15 minutes).
