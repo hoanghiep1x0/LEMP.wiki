@@ -4,7 +4,6 @@ Installation Steps
 
 ```
 sudo apt-get update
-
 ```
 
 ```
