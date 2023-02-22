@@ -61,7 +61,9 @@ touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 
 When done with the configuration run the installer.Change the user_login  and passwod_login and  example.com according to your settings.
 
-Login ssh using port 6000 not 22 after install.
+To login with the right user login ssh using port 6000 not 22 after install.
+
+Use the ssh key to log in as the root user. Many software support login with key such as PuTTy, Bitvise, ZOC and select the previously created Private Key file.
 
 ```
 /opt/lemp/install.sh -u user_login -h example.com -p passwod_login;
