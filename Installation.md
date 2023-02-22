@@ -28,7 +28,10 @@ nano /opt/lemp/install.sh
 
 Add your public key here. This step is must as in future you might loose access to your VM if you are accessing it using password based authentication as I will be soon disabling it and root login by default.
 
-Example  public key  with ssh
+
+Use the ssh key to log in as the root user. Many software support login with key such as PuTTy, Bitvise, ZOC and select the previously created Private Key file.
+
+Example  public key with ssh
 ```
 sudo ssh-keygen
 ```
@@ -62,8 +65,6 @@ touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 When done with the configuration run the installer.Change the user_login  and passwod_login and  example.com according to your settings.
 
 To login with the right user login ssh using port 6000 not 22 after install.
-
-Use the ssh key to log in as the root user. Many software support login with key such as PuTTy, Bitvise, ZOC and select the previously created Private Key file.
 
 ```
 /opt/lemp/install.sh -u user_login -h example.com -p passwod_login;
