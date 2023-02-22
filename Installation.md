@@ -43,8 +43,8 @@ The output will look like this
 root@vultr:~# sudo ssh-keygen
 Generating public/private rsa key pair.
 Enter file in which to save the key (/root/.ssh/id_rsa):
-Enter passphrase (empty for no passphrase):
-Enter same passphrase again:
+Enter passphrase (empty for no passphrase):[[ENTER_PASSWORD]]
+Enter same passphrase again: [[COMFIRM_PASSWORD]]
 Your identification has been saved in /root/.ssh/id_rsa
 Your public key has been saved in /root/.ssh/id_rsa.pub
 The key fingerprint is:
