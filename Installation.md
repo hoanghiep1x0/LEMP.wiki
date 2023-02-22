@@ -48,7 +48,7 @@ touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 
 When done with the configuration run the installer.Change the user_login  and passwod_login and  example.com according to your settings.
 
-using port 6000 not 22.
+Login ssh using port 6000 not 22 after install.
 
 ```
 /opt/lemp/install.sh -u user_login -h example.com -p passwod_login;
