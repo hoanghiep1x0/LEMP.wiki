@@ -69,7 +69,7 @@ When done with the configuration run the installer.Change the user_login  and us
 To login with the right user login ssh using port 6000 not 22 after install.
 
 ```
-/opt/lemp/install.sh -u user_site -h example.com -p passwod_login;
+sudo /opt/lemp/install.sh -u user_site -h example.com -p passwod_login;
 ```
 
 It generally took a 15-60 minute installation time with a 1GB vultr (15 minutes).
@@ -85,3 +85,32 @@ source ~/.bashrc
 * `exit/logout` and login again. If you are logging in again.To use the login library command with keys user root. To login as site use user_site and password then make sure you are using the correct SSH port which is NOT 22 but would have been changed to 6000.
 The installer outputs a log file location in /tmp path. Its best to review it and see if everything went well
 All most all of the sites (PHP,Python,NodeJS etc) comes with a basic setup to make sure everyhing went well
+
+---- Success ----------
+
+```
+sudo /opt/lemp/install.sh -u hoanghiep1x0 -h api.softautotool.com -p password;
+
+-------------------
+Creating Sudo User: hoanghiep1x0 as it doesn't exists
+Adding user `hoanghiep1x0' ...
+Adding new group `hoanghiep1x0' (1001) ...
+Adding new user `hoanghiep1x0' (1001) with group `hoanghiep1x0' ...
+Creating home directory `/home/hoanghiep1x0' ...
+Copying files from `/etc/skel' ...
+https://lowendtalk.com/discussion/178867/lemp-installer-with-handy-utility-scripts
+--------------------
+Running apt autoremove to remove extra packages
+Generating hostname SSL Certificates
+api.softautotool.com has address 140.82.45.28
+Generating SSL (This may take a while)
+Creating api.softautotool.com site with username hoanghiep1x0
+Installing phpmyadmin at api.softautotool.com
+Installing adminer at api.softautotool.com
+Installing phppgadmin at api.softautotool.com
+Installing Cron
+Time Taken to install: 0:14:40
+```
+Login with user hoanghiep1x0  and password port ssh 6000.
+
+sudo => command to next.....
