@@ -26,13 +26,7 @@ Edit the install.sh script.
 nano /opt/lemp/install.sh
 ```
 
-
 Add your public key here. This step is must as in future you might loose access to your VM if you are accessing it using password based authentication as I will be soon disabling it and root login by default.
-
-```
-nano /opt/lemp/templates/ssh/.ssh/authorized_keys
-nano /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
-```
 
 Example  public key  with ssh
 ```
