@@ -37,6 +37,21 @@ nano /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 Example  public key  with ssh
 ```
 sudo ssh-keygen
+```
+The output will look like this
+```
+root@vultr:~# sudo ssh-keygen
+Generating public/private rsa key pair.
+Enter file in which to save the key (/root/.ssh/id_rsa):
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /root/.ssh/id_rsa
+Your public key has been saved in /root/.ssh/id_rsa.pub
+The key fingerprint is:
+SHA256:+XYdy6B3YqutX2mNK2X1wi5oijOrIu9ysA56bazo740 root@vultr
+```
+The command below will copy it to the file
+```
 touch /opt/lemp/templates/ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 
