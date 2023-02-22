@@ -5,8 +5,13 @@ Installation Steps
 ```
 sudo apt-get update
 
-sudo apt-get install screen git -y
+```
 
+```
+sudo apt-get install screen git -y
+```
+
+```
 screen -S installer
 ```
 
