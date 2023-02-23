@@ -34,9 +34,6 @@ If you don't want to add your public key then you MUST remove my public key as i
 ```
 rm /opt/lemp/templates/ssh/.ssh/authorized_keys
 rm /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
-touch /opt/lemp/templates/ssh/.ssh/authorized_keys
-touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
-
 ```
 Example  public key with ssh
 ```
