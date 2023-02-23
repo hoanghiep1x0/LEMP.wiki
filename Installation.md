@@ -70,6 +70,8 @@ When done with the configuration run the installer.Change the user_login  and us
 
 To login with the right user login ssh using port 6000 not 22 after install.
 
+https://bobcares.com/blog/vultr-disable-root-login/
+
 ```
 sudo /opt/lemp/install.sh -u user_site -h example.com -p passwod_login;
 ```
