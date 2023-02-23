@@ -66,7 +66,7 @@ chown $USER:$USER ~/.ssh -R
 
 ```
 
-then test login ssh from machine with private key dowload file "id_rsa"
+then test login ssh from machine laptop or desktop PC with dowload file private key "id_rsa"
 Run ssh command from your directory
 
 ``` 
