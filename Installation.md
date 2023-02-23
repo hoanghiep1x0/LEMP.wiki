@@ -117,9 +117,7 @@ Run 'do-release-upgrade' to upgrade to it.
 *** System restart required ***
 Last login: Thu Feb 23 14:12:28 2023 from 42.115.106.122
 ```
-When done with the configuration run the installer.Change the user_login  and user_site and  example.com according to your settings.
-
-To login with the right user login ssh using port 6000 not 22 after install.
+When done with the configuration run the installer.
 
 https://bobcares.com/blog/vultr-disable-root-login/
 
