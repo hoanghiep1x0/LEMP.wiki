@@ -28,7 +28,6 @@ nano /opt/lemp/install.sh
 
 Add your public key here. This step is must as in future you might loose access to your VM if you are accessing it using password based authentication as I will be soon disabling it and root login by default.
 
-
 Use the ssh key to log in as the root user. Many software support login with key such as PuTTy, Bitvise, ZOC and select the previously created Private Key file.
 
 If you don't want to add your public key then you MUST remove my public key as it is currently in this repo. Its better to empty the files using this command
@@ -37,6 +36,7 @@ rm /opt/lemp/templates/ssh/.ssh/authorized_keys
 rm /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
+
 ```
 Example  public key with ssh
 ```
