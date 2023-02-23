@@ -61,6 +61,7 @@ The command below will copy it to the file
 touch /root/.ssh/authorized_keys
 ```
 ```
+echo $(cat /root/.ssh/id_rsa.pub) >> /root/.ssh/authorized_keys
 echo $(cat /root/.ssh/id_rsa.pub) >> /opt/lemp/templates/ssh/.ssh/authorized_keys
 echo $(cat /root/.ssh/id_rsa.pub) >> /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 ```
