@@ -66,6 +66,57 @@ chown $USER:$USER ~/.ssh -R
 
 ```
 
+then test login ssh from machine with private key dowload file "id_rsa"
+Run ssh command from your directory
+
+``` 
+ssh -i ./id_rsa root@IP_DOMAIN
+```
+If it asks for the file password, enter the file password. See example :
+```
+ ssh -i ./id_rsa root@108.160.137.17
+The authenticity of host '108.160.137.17 (108.160.137.17)' can't be established.
+ED25519 key fingerprint is SHA256:1FcbE0I7y9DteH10ge04wbbwZrNgxiDUaYwJOVJyHj4.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '108.160.137.17' (ED25519) to the list of known hosts.
+Enter passphrase for key './id_rsa':
+Welcome to Ubuntu 20.04.5 LTS (GNU/Linux 5.4.0-137-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+  System information as of Thu 23 Feb 2023 02:18:54 PM UTC
+
+  System load:             0.0
+  Usage of /:              28.2% of 23.34GB
+  Memory usage:            24%
+  Swap usage:              0%
+  Processes:               138
+  Users logged in:         0
+  IPv4 address for enp1s0: 108.160.137.17
+  IPv6 address for enp1s0: 2001:19f0:7001:180c:5400:4ff:fe51:9347
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+New release '22.04.1 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+*** System restart required ***
+Last login: Thu Feb 23 14:12:28 2023 from 42.115.106.122
+```
 When done with the configuration run the installer.Change the user_login  and user_site and  example.com according to your settings.
 
 To login with the right user login ssh using port 6000 not 22 after install.
