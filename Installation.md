@@ -62,8 +62,7 @@ touch /root/.ssh/authorized_keys
 ```
 ```
 echo $(cat /root/.ssh/id_rsa.pub) >> /root/.ssh/authorized_keys
-echo $(cat /root/.ssh/id_rsa.pub) >> /opt/lemp/templates/ssh/.ssh/authorized_keys
-echo $(cat /root/.ssh/id_rsa.pub) >> /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
+chmod 600 /root/.ssh/authorized_keys
 ```
 
 When done with the configuration run the installer.Change the user_login  and user_site and  example.com according to your settings.
