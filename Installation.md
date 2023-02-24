@@ -177,6 +177,19 @@ Login with user hoanghiep1x0  and password port ssh 6000.
 or
 
 ```
-ssh -i ./id_rsa user@domain -port 6000
+ssh -i ./id_rsa user@domain -p 6000
+```
+if you want to login as root user you need to login with current user and edit file with command ``` sudo nano /etc/ssh/sshd_config ```
+edit some lines after
+
+```
+loginRoot yes
+```
+
+restart 
+
+```
+service sshd restart
+service ssh restart
 ```
 sudo => command to next.....
