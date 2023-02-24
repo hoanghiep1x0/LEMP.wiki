@@ -183,7 +183,9 @@ if you want to login as root user you need to login with current user and edit f
 edit some lines after
 
 ```
-loginRoot yes
+PermitRootLogin yes
+PermitRootLogin prohibit-password
+PasswordAuthentication yes
 ```
 
 restart 
