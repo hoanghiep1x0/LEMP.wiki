@@ -174,4 +174,9 @@ Time Taken to install: 0:14:40
 ```
 Login with user hoanghiep1x0  and password port ssh 6000.
 
+or
+
+```
+ssh -i ./id_rsa user@domain -port 6000
+```
 sudo => command to next.....
